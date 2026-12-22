@@ -1,33 +1,23 @@
-# My Portfolio
+# Gokul Krishna — Cinematic Developer Portfolio
 
-Welcome to my personal portfolio website.
+A responsive, animated portfolio website using plain HTML, CSS and JavaScript.
 
-## About Me
+## Preview
+Open `index.html` in a browser. An internet connection is needed for the Google Fonts and Web3Forms contact endpoint.
 
-I am a .Net developer passionate about building modern softwares.
+## Included sections
+- Cinematic introduction
+- Expertise
+- Selected projects
+- About and technology stack
+- Certifications
+- Contact form
 
-## Technologies Used
+## Assets
+Your existing profile photo, project images and certificates are retained in the `images` folder.
 
-- HTML5
-- Tailwind CSS
-- Alpine.js
-- JavaScript
-
-## Live Website
-
-https://gkhub-tech.github.io/Portfolio/
-
-## Features
-
-- Responsive design
-- Project showcase
-- Blog section
-- Contact information
-
-## Author
-
-GKHUB Tech
-
-## License
-
-This project is for personal portfolio use.
+## Notes
+- Responsive layouts for desktop, tablet and mobile.
+- Scroll reveals, animated hero typography, ambient gradients, hover interactions and page-transition curtain.
+- Respects `prefers-reduced-motion`.
+- The contact form retains the existing Web3Forms access key from the source project. Verify that key with your Web3Forms account before publishing.
