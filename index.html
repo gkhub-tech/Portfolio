@@ -1,51 +1,192 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#080b18"><meta name="description" content="Explore Gokul Krishna's interactive 3D software engineering portfolio.">
-<title>Gokul Krishna | Interactive 3D Portfolio</title>
-<link rel="icon" type="image/png" href="./images/FavIcon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#080b18;--ink:#f7f8ff;--muted:#c2c7dc;--violet:#a855f7;--blue:#38bdf8;--pink:#fb70c7;--glass:rgba(10,15,35,.76);--line:rgba(173,184,255,.25)}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}body{background:radial-gradient(ellipse at 50% 100%,#18234b 0,transparent 55%),#080b18}button,a{font:inherit}button{color:inherit}.world{position:fixed;inset:0;overflow:hidden}#scene{position:absolute;inset:0;width:100%;height:100%;display:block}.vignette{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(3,5,17,.62),transparent 22%,transparent 70%,rgba(3,5,17,.72)),radial-gradient(ellipse at center,transparent 40%,rgba(3,5,17,.28) 100%)}.topbar{position:absolute;z-index:5;top:0;left:0;right:0;padding:clamp(13px,2.5vw,25px) clamp(15px,4vw,55px);display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:white}.brandmark{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,#a855f7,#318bff);font:700 1rem 'Space Grotesk';box-shadow:0 0 30px #8b5cf655}.brand strong{display:block;font:700 1rem 'Space Grotesk'}.brand small{display:block;color:#b8c0dc;font-size:.7rem;margin-top:2px}.toplinks{display:flex;gap:8px;align-items:center}.toplinks button,.talk{border:1px solid var(--line);background:rgba(9,13,31,.55);backdrop-filter:blur(14px);border-radius:999px;padding:10px 15px;color:#eef1ff;font-size:.8rem;cursor:pointer;transition:.25s}.toplinks button:hover,.talk:hover{border-color:#a78bfa;background:#37216a88;transform:translateY(-2px)}.talk{background:linear-gradient(110deg,#8b35e8,#2879ed);border:0;font-weight:700;box-shadow:0 0 25px #7846ed66}.intro{position:absolute;z-index:3;left:50%;top:clamp(92px,15vh,155px);transform:translateX(-50%);text-align:center;width:min(760px,92vw);pointer-events:none;text-shadow:0 4px 25px #080b18}.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:#c4b5fd;font-weight:800}.intro h1{font:700 clamp(2.5rem,7vw,5.8rem)/.98 'Space Grotesk';letter-spacing:-.065em;margin:12px 0;background:linear-gradient(100deg,#fff 12%,#e3c7ff 45%,#76d6ff 85%);color:transparent;background-clip:text}.intro p{margin:12px auto 0;color:#e4e8ff;font-size:clamp(.95rem,1.8vw,1.15rem);font-weight:600}.hint{position:absolute;z-index:4;bottom:clamp(105px,15vh,155px);left:50%;transform:translateX(-50%);text-align:center;width:max-content;max-width:90vw;color:#f4eaff;text-shadow:0 2px 15px #000;font-weight:700;font-size:.9rem}.arrows{display:grid;grid-template-columns:repeat(3,38px);gap:5px;justify-content:center;margin:11px auto}.arrows button{height:34px;border:1px solid #d6b5ff99;background:#271b4e99;border-radius:9px;box-shadow:0 0 15px #a855f744;cursor:pointer}.arrows button:active{background:#a855f7}.arrows .blank{visibility:hidden}.hint small{display:block;color:#c5cbe4;font-size:.72rem;font-weight:500}.hotspot-label{position:absolute;z-index:3;left:50%;top:54%;transform:translate(-50%,-50%);border:1px solid #e7c2ff88;background:#17102acc;box-shadow:0 0 25px #b34cff77;border-radius:13px;padding:10px 15px;text-align:center;pointer-events:none;white-space:nowrap}.hotspot-label b{display:block;font:700 .9rem 'Space Grotesk';color:#fff}.hotspot-label small{font-size:.68rem;color:#d7c5ff}.panel{position:absolute;z-index:10;right:clamp(12px,3vw,38px);top:50%;transform:translate(20px,-50%);width:min(410px,calc(100vw - 28px));max-height:min(78vh,700px);overflow:auto;padding:25px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(19,22,49,.94),rgba(7,11,27,.94));backdrop-filter:blur(22px);box-shadow:0 25px 90px #0009,0 0 50px #8249f522;opacity:0;visibility:hidden;transition:opacity .35s,transform .35s,visibility .35s}.panel.open{opacity:1;visibility:visible;transform:translate(0,-50%)}.close{position:absolute;right:15px;top:14px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#ffffff10;cursor:pointer}.panel .kicker{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#c4a7ff;font-weight:800}.panel h2{font:700 2rem/1.05 'Space Grotesk';margin:10px 35px 12px 0;letter-spacing:-.04em}.panel p{color:var(--muted);font-size:.91rem;line-height:1.75}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0}.chips span{font-size:.72rem;padding:7px 10px;border-radius:999px;background:#8b5cf71c;border:1px solid #a78bfa55;color:#e8ddff}.panel-link{display:inline-flex;margin-top:8px;padding:11px 15px;border-radius:999px;background:linear-gradient(110deg,#8b35e8,#2879ed);font-size:.82rem;font-weight:700;text-decoration:none}.portrait{width:76px;height:76px;border-radius:20px;object-fit:cover;float:right;margin:0 0 12px 15px;border:1px solid #bda5ff88}.status{position:absolute;z-index:4;left:clamp(15px,4vw,55px);bottom:24px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:#080d20b8;backdrop-filter:blur(12px);color:#cbd4f0;font-size:.72rem}.status i{display:inline-block;width:7px;height:7px;background:#6ee7b7;border-radius:50%;box-shadow:0 0 12px #6ee7b7;margin-right:8px}.mobile-controls{display:none;position:absolute;z-index:6;bottom:25px;right:18px;grid-template-columns:repeat(3,43px);gap:5px}.mobile-controls button{height:41px;border-radius:12px;border:1px solid #d6b5ff88;background:#21163fc9;backdrop-filter:blur(10px);font-size:1rem}.mobile-controls .empty{visibility:hidden}.screen-note{position:absolute;z-index:4;right:22px;bottom:27px;color:#aeb8d8;font-size:.68rem;text-align:right}.fade{animation:fade .9s ease both}@keyframes fade{from{opacity:0;transform:translate(-50%,12px)}to{opacity:1;transform:translate(-50%,0)}}@media(max-width:700px){.toplinks{display:none}.intro{top:105px}.intro h1{font-size:clamp(2.5rem,12vw,4.1rem)}.hint{bottom:115px;font-size:.8rem}.status{bottom:18px;font-size:.65rem}.screen-note{display:none}.mobile-controls{display:grid}.panel{right:10px;left:10px;top:auto;bottom:12px;width:auto;max-height:65vh;transform:translateY(20px);padding:21px}.panel.open{transform:translateY(0)}.panel h2{font-size:1.65rem}.hotspot-label{top:58%}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gokul Krishna, .NET Developer in Dubai</title>
+<meta name="description" content="Gokul Krishna is a .NET developer in Dubai building web and Windows applications, databases and reports.">
+<meta property="og:title" content="Gokul Krishna, .NET Developer">
+<meta property="og:description" content="Web and Windows applications, databases and reports. Based in Dubai.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="images/FavIcon.png">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="world"><canvas id="scene" aria-label="Interactive 3D portfolio world"></canvas><div class="vignette"></div>
-<header class="topbar"><a class="brand" href="#" aria-label="Gokul Krishna home"><span class="brandmark">GK</span><span><strong>Gokul Krishna</strong><small>Software Engineer</small></span></a><nav class="toplinks" aria-label="Portfolio sections"><button data-panel="about">About</button><button data-panel="experience">Experience</button><button data-panel="skills">Skills</button><button data-panel="projects">Projects</button><button data-panel="contact">Contact</button></nav><button class="talk" data-panel="contact">Let's Talk ↗</button></header>
-<div class="intro fade"><div class="eyebrow">A playable portfolio experience</div><h1>Gokul Krishna</h1><p>Software Engineer · Application Support Specialist</p></div>
-<div class="hotspot-label" id="hotspotLabel"><b>Explore the world</b><small>Move towards a glowing portal</small></div>
-<div class="hint"><div>Use the controls to explore</div><div class="arrows"><button class="blank" tabindex="-1">·</button><button data-move="up" aria-label="Move forward">▲</button><button class="blank" tabindex="-1">·</button><button data-move="left" aria-label="Move left">◀</button><button data-move="down" aria-label="Move backward">▼</button><button data-move="right" aria-label="Move right">▶</button></div><small>Arrow keys / WASD · Tap controls on mobile</small></div>
-<div class="status"><i></i>Interactive world · Explore at your own pace</div><div class="screen-note">Discover my work by exploring the portals</div>
-<div class="mobile-controls"><button class="empty" tabindex="-1">·</button><button data-move="up">▲</button><button class="empty" tabindex="-1">·</button><button data-move="left">◀</button><button data-move="down">▼</button><button data-move="right">▶</button></div>
-<aside class="panel" id="panel" aria-live="polite"><button class="close" id="close" aria-label="Close panel">×</button><div id="panelContent"></div></aside>
-</div>
-<script type="module">
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
-const canvas=document.querySelector('#scene');const scene=new THREE.Scene();scene.background=new THREE.Color('#0b1024');scene.fog=new THREE.FogExp2('#0b1024',.018);
-const camera=new THREE.PerspectiveCamera(48,innerWidth/innerHeight,.1,180);camera.position.set(0,12,18);camera.lookAt(0,0,0);
-const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.8));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
-scene.add(new THREE.HemisphereLight('#c7d9ff','#26304d',2.1));const sun=new THREE.DirectionalLight('#fff0ff',3);sun.position.set(-8,15,8);sun.castShadow=true;scene.add(sun);const blueLight=new THREE.PointLight('#3d8dff',38,35);blueLight.position.set(7,5,-5);scene.add(blueLight);const pinkLight=new THREE.PointLight('#ff4fc8',30,30);pinkLight.position.set(-8,4,3);scene.add(pinkLight);
-const mat=(color,roughness=.8,emissive=null)=>new THREE.MeshStandardMaterial({color,roughness,emissive:emissive||'#000000',emissiveIntensity:emissive?1.1:0});
-const ground=new THREE.Mesh(new THREE.PlaneGeometry(100,100,1,1),mat('#246b79'));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
-// Softly varied low-poly landscape patches
-for(let i=0;i<100;i++){const x=(Math.random()-.5)*75,z=(Math.random()-.5)*65;const g=new THREE.CircleGeometry(.3+Math.random()*.9,5+Math.floor(Math.random()*3));const m=mat(['#277b83','#2d7187','#347b86','#385e83'][i%4]);const p=new THREE.Mesh(g,m);p.rotation.x=-Math.PI/2;p.position.set(x,.025,z);scene.add(p)}
-// stylised pink and lavender trees
-function tree(x,z,s=1,color='#ed78c9'){const group=new THREE.Group();const trunk=new THREE.Mesh(new THREE.CylinderGeometry(.09*s,.15*s,.8*s,5),mat('#4a405e'));trunk.position.y=.4*s;group.add(trunk);for(let j=0;j<3;j++){const crown=new THREE.Mesh(new THREE.IcosahedronGeometry((.55-j*.06)*s,1),mat(color));crown.position.set((Math.random()-.5)*.22*s,(.85+j*.28)*s,(Math.random()-.5)*.22*s);crown.scale.set(1,.85,1);crown.castShadow=true;group.add(crown)}group.position.set(x,0,z);scene.add(group)}
-for(let i=0;i<48;i++){let a=Math.random()*Math.PI*2,r=13+Math.random()*23;tree(Math.cos(a)*r,Math.sin(a)*r,.7+Math.random()*.9,i%3?'#ee83c9':'#b58cf7')}
-function rock(x,z,s=1){const r=new THREE.Mesh(new THREE.DodecahedronGeometry(s,0),mat('#41445f'));r.position.set(x,s*.55,z);r.rotation.set(Math.random(),Math.random(),Math.random());r.scale.y=.7;r.castShadow=true;scene.add(r)}for(let i=0;i<30;i++)rock((Math.random()-.5)*42,(Math.random()-.5)*36,.35+Math.random()*1.1);
-// luminous portals mark each portfolio area
-const portalData=[{id:'about',name:'ABOUT',sub:'Who I am',x:-8,z:-5,color:'#b56aff'},{id:'experience',name:'EXPERIENCE',sub:'My journey',x:8,z:-8,color:'#55baff'},{id:'skills',name:'SKILLS',sub:'What I work with',x:-9,z:8,color:'#ff70c7'},{id:'projects',name:'PROJECTS',sub:'Things I have built',x:9,z:7,color:'#6de4dc'},{id:'contact',name:'CONTACT',sub:'Let us connect',x:0,z:-15,color:'#a78bfa'}];const portals=[];
-portalData.forEach((d,i)=>{const group=new THREE.Group();group.position.set(d.x,0,d.z);const ring=new THREE.Mesh(new THREE.TorusGeometry(1.45,.1,12,64),new THREE.MeshStandardMaterial({color:d.color,emissive:d.color,emissiveIntensity:2.2,metalness:.3,roughness:.25}));ring.position.y=1.6;ring.rotation.x=Math.PI/2;group.add(ring);const inner=new THREE.Mesh(new THREE.CircleGeometry(1.32,48),new THREE.MeshBasicMaterial({color:d.color,transparent:true,opacity:.14,side:THREE.DoubleSide}));inner.position.y=1.6;inner.rotation.x=-Math.PI/2;group.add(inner);const base=new THREE.Mesh(new THREE.CylinderGeometry(1.7,1.9,.18,32),mat('#30345b'));base.position.y=.09;group.add(base);const light=new THREE.PointLight(d.color,8,9);light.position.y=2.2;group.add(light);scene.add(group);portals.push({data:d,group,ring})});
-// Low-poly explorer character, with a small animated bob
-const player=new THREE.Group();const body=new THREE.Mesh(new THREE.CapsuleGeometry(.32,.7,4,8),mat('#17243c'));body.position.y=.85;body.castShadow=true;player.add(body);const jacket=new THREE.Mesh(new THREE.CapsuleGeometry(.34,.42,4,8),mat('#242b54'));jacket.position.y=.85;player.add(jacket);const head=new THREE.Mesh(new THREE.SphereGeometry(.25,12,10),mat('#d5a58b'));head.position.y=1.55;head.castShadow=true;player.add(head);const hair=new THREE.Mesh(new THREE.SphereGeometry(.26,12,8),mat('#171522'));hair.scale.set(1,.55,1);hair.position.set(0,1.7,-.02);player.add(hair);const footMat=mat('#111827');for(const x of [-.17,.17]){const foot=new THREE.Mesh(new THREE.BoxGeometry(.18,.35,.25),footMat);foot.position.set(x,.2,0);player.add(foot)}player.position.set(0,0,2);scene.add(player);
-// Decorative stones and path lights
-for(let i=0;i<18;i++){const l=new THREE.Mesh(new THREE.SphereGeometry(.07,8,8),new THREE.MeshBasicMaterial({color:i%2?'#b56aff':'#5bc8ff'}));const a=i/18*Math.PI*2;l.position.set(Math.cos(a)*5,.15,Math.sin(a)*5);scene.add(l)}
-const panel=document.querySelector('#panel'),content=document.querySelector('#panelContent'),label=document.querySelector('#hotspotLabel');const copy={about:{k:'ABOUT ME',title:'Turning ideas into useful solutions.',body:'I’m Gokul Krishna, a Software Engineer and Application Support Specialist based in Dubai. I have 4+ years of experience across software development and application support, building dependable applications and helping business-critical systems run smoothly.',chips:['C#','.NET','ASP.NET Core','Application Support'],image:'./images/My_Profile.jpeg'},experience:{k:'EXPERIENCE',title:'Development meets real-world support.',body:'My experience spans software engineering, application support and healthcare IT. I work across application maintenance, troubleshooting, deployments, user support and integration-focused workflows.',chips:['Software Engineering','Application Support','Healthcare IT','IIS Deployment']},skills:{k:'TECH STACK',title:'Tools I work with.',body:'A practical technology stack for building, integrating and supporting applications.',chips:['C#','ASP.NET Core','REST APIs','SQL Server','MySQL','WinForms','.NET','HL7','Git','Bitbucket','IIS','GitHub Copilot','ChatGPT','Claude','Gemini']},projects:{k:'SELECTED WORK',title:'Solutions built around real workflows.',body:'Explore examples of application work, including clinic management and healthcare workflows, billing software and attendance management.',chips:['Clinic Management Software','NABIDH / Riayati / Malaffi','Billing Software','Attendance Management'],link:'projects.html'},contact:{k:'GET IN TOUCH',title:'Let’s build something meaningful.',body:'Open to discussing software engineering and application support opportunities. Reach out by email or connect on LinkedIn.',chips:['Dubai, UAE','Software Engineer','Application Support'],link:'mailto:gokulkrishna7510@gmail.com'}};
-function openPanel(id){const d=copy[id];if(!d)return;content.innerHTML=`<div class="kicker">${d.k}</div>${d.image?`<img class="portrait" src="${d.image}" alt="Gokul Krishna">`:''}<h2>${d.title}</h2><p>${d.body}</p><div class="chips">${d.chips.map(x=>`<span>${x}</span>`).join('')}</div>${d.link?`<a class="panel-link" href="${d.link}">${id==='contact'?'Email me ↗':'Explore details ↗'}</a>`:''}`;panel.classList.add('open');}
-document.querySelectorAll('[data-panel]').forEach(b=>b.addEventListener('click',()=>openPanel(b.dataset.panel)));document.querySelector('#close').addEventListener('click',()=>panel.classList.remove('open'));
-const keys={};let moveX=0,moveZ=0;function setMove(dir,on){const v=on?1:0;if(dir==='up')keys.KeyW=keys.ArrowUp=v;if(dir==='down')keys.KeyS=keys.ArrowDown=v;if(dir==='left')keys.KeyA=keys.ArrowLeft=v;if(dir==='right')keys.KeyD=keys.ArrowRight=v}addEventListener('keydown',e=>{if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();keys[e.code]=true;if(e.code==='Escape')panel.classList.remove('open')});addEventListener('keyup',e=>keys[e.code]=false);addEventListener('blur',()=>Object.keys(keys).forEach(k=>keys[k]=false));document.querySelectorAll('[data-move]').forEach(b=>{const d=b.dataset.move;b.addEventListener('pointerdown',e=>{e.preventDefault();setMove(d,true)});['pointerup','pointerleave','pointercancel'].forEach(ev=>b.addEventListener(ev,()=>setMove(d,false)))});
-const clock=new THREE.Clock();let nearest=null;function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.04),t=clock.elapsedTime;const forward=(keys.KeyW||keys.ArrowUp?1:0)-(keys.KeyS||keys.ArrowDown?1:0),side=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0);if(forward||side){const len=Math.hypot(forward,side)||1;player.position.x+=side/len*dt*5.2;player.position.z-=forward/len*dt*5.2;player.rotation.y=Math.atan2(side,-forward);player.position.x=THREE.MathUtils.clamp(player.position.x,-24,24);player.position.z=THREE.MathUtils.clamp(player.position.z,-24,24)}player.position.y=Math.sin(t*8)*.035*(forward||side?1:0);portals.forEach((p,i)=>{p.ring.rotation.z=t*.45+i*.4;p.ring.position.y=1.6+Math.sin(t*1.5+i)*.12});const target=new THREE.Vector3(player.position.x*.45,0,player.position.z*.45);camera.position.x+=(player.position.x*.55-camera.position.x)*.025;camera.position.z+=(player.position.z*.55+17-camera.position.z)*.025;camera.lookAt(target.x,0,target.z);let min=Infinity;nearest=null;portals.forEach(p=>{const dist=player.position.distanceTo(new THREE.Vector3(p.data.x,0,p.data.z));if(dist<min){min=dist;nearest=p}});if(nearest&&min<3.3){label.style.left='50%';label.innerHTML=`<b>${nearest.data.name}</b><small>Press Enter or tap to explore</small>`}else{label.innerHTML='<b>Explore the world</b><small>Move towards a glowing portal</small>'}renderer.render(scene,camera)}animate();addEventListener('keydown',e=>{if(e.code==='Enter'&&nearest&&player.position.distanceTo(new THREE.Vector3(nearest.data.x,0,nearest.data.z))<3.5)openPanel(nearest.data.id)});canvas.addEventListener('click',()=>{if(nearest&&player.position.distanceTo(new THREE.Vector3(nearest.data.x,0,nearest.data.z))<4)openPanel(nearest.data.id)});
-const resize=()=>{camera.aspect=innerWidth/innerHeight;camera.fov=innerWidth<700?58:48;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.8))};addEventListener('resize',resize);resize();
-</script>
-</body></html>
+<div class="intro" aria-hidden="true"><span>Gokul</span><i></i></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#top">Gokul<b>.</b></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#expertise">Expertise</a><a href="#work">Projects</a><a href="#about">About</a><a href="#certs">Certifications</a>
+    <a class="pill" href="#contact">Hire me</a>
+  </nav>
+  <button class="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-art"><img src="images/hero.webp" alt="Illustration of a developer at two monitors beside a bright window" fetchpriority="high"></div>
+  <canvas class="motes" aria-hidden="true"></canvas>
+  <div class="hero-copy wrap">
+    <h1 aria-label="Gokul Krishna"><span class="word">Gokul</span> <span class="word">Krishna</span></h1>
+    <div class="hero-row">
+      <p>.NET developer in Dubai. I build reliable web and Windows applications, from the database up to the last report.</p>
+      <div class="actions">
+        <a class="btn solid" data-magnet href="#work">See my projects</a>
+        <a class="btn glass" data-magnet href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <dl class="stats">
+      <div><dt>Projects delivered</dt><dd data-count="15">15+</dd></div>
+      <div><dt>Tools and frameworks</dt><dd data-count="10">10+</dd></div>
+      <div><dt>Years of experience</dt><dd data-count="4">4+</dd></div>
+      <div class="open"><dt>Status</dt><dd>Open to work</dd></div>
+    </dl>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>.NET 9</span><span>ASP.NET Core</span><span>C#</span><span>SQL Server</span><span>MySQL</span><span>React</span><span>Web APIs</span><span>Stored procedures</span><span>Crystal Reports</span><span>RDLC</span><span>GitHub Actions</span>
+</div></div>
+
+<section id="expertise" class="expertise wrap">
+  <h2 class="title">What I do</h2>
+  <div class="stack">
+    <article class="layer l1">
+      <div><h3>Backend development</h3><p>Secure, scalable and maintainable server-side solutions. Clean APIs, business logic, authentication and performance tuning, so your application runs reliably.</p></div>
+      <div class="viz api" aria-hidden="true">
+        <span class="node">Client</span><span class="wire"><i></i><i></i><i></i></span><span class="node">API</span><span class="wire"><i></i><i></i><i></i></span><span class="node">Data</span>
+      </div>
+    </article>
+    <article class="layer l2">
+      <div><h3>Database design and management</h3><p>Microsoft SQL Server and MySQL: data modelling, optimisation, indexing, migrations, stored procedures and architecture that scales.</p></div>
+      <div class="viz db" aria-hidden="true">
+        <div class="tbl"><b>Patients</b><i></i><i></i><i></i></div>
+        <svg viewBox="0 0 80 60"><path d="M0 14H40V46H80"/></svg>
+        <div class="tbl"><b>Visits</b><i></i><i></i><i></i></div>
+      </div>
+    </article>
+    <article class="layer l3">
+      <div><h3>Reports and analytics</h3><p>Crystal Reports, RDLC and Quest. Custom dashboards, interactive reports and automated generation that turn raw data into decisions.</p></div>
+      <div class="viz chart" aria-hidden="true">
+        <i style="--h:38%"></i><i style="--h:56%"></i><i style="--h:47%"></i><i style="--h:72%"></i><i style="--h:64%"></i><i style="--h:88%"></i><i style="--h:100%"></i>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="work" class="work wrap">
+  <h2 class="title">Selected projects</h2>
+
+  <article class="project">
+    <figure class="shot light" data-tilt><img src="images/clinic.webp" alt="Clinic management illustration: two medics with a screen, checklist and medicines" loading="lazy"></figure>
+    <div class="info">
+      <h3>Clinic Management Software</h3>
+      <p>One platform for patient care, appointment scheduling, billing and administration, from registration and medical records through to invoicing and reporting.</p>
+      <ul class="feats"><li>Electronic medical records</li><li>Appointments and automated reminders</li><li>Digital prescriptions</li><li>Staff management and analytics</li></ul>
+      <ul class="tags"><li>React</li><li>ASP.NET</li><li>MySQL</li></ul>
+    </div>
+  </article>
+
+  <article class="project flip">
+    <figure class="shot" data-tilt><img src="images/billing.webp" alt="Person selecting an invoice icon on a floating screen" loading="lazy"></figure>
+    <div class="info">
+      <h3>Billing Software</h3>
+      <p>Automates invoicing, payment tracking and financial management for small businesses, service providers, retail stores and enterprises.</p>
+      <ul class="feats"><li>Accurate invoice creation</li><li>Payment and transaction tracking</li><li>Full view of your finances</li></ul>
+      <ul class="tags"><li>ASP.NET</li><li>C#</li></ul>
+    </div>
+  </article>
+
+  <article class="project">
+    <figure class="shot" data-tilt><img src="images/attendance.webp" alt="Attendance and registration illustration" loading="lazy"></figure>
+    <div class="info">
+      <h3>Attendance Management System</h3>
+      <p>A simple, reliable way for educational institutions to manage student attendance, monitor records and generate reports.</p>
+      <ul class="feats"><li>Student attendance</li><li>Record monitoring</li><li>Report generation</li></ul>
+      <ul class="tags"><li>ASP.NET</li><li>SQL Server</li></ul>
+    </div>
+  </article>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <h2 class="title">Good design, dependable code</h2>
+      <p>I'm Gokul, a .NET developer with 4+ years of hands-on experience building robust, scalable web and Windows applications. Based in Dubai, I bring a full-stack view: clean front ends on solid back-end architecture and APIs.</p>
+      <p>I work with .NET, Microsoft SQL Server, MySQL, stored procedures, Crystal Reports and RDLC to deliver complete solutions that are fast, secure and built to last.</p>
+    </div>
+    <div class="console">
+      <div class="console-bar"><span>gokul.sql</span><button type="button" class="run">Run query</button></div>
+      <pre><code class="sql" aria-label="SELECT area, tools FROM Gokul.Skills;"></code></pre>
+      <table>
+        <thead><tr><th>area</th><th>tools</th></tr></thead>
+        <tbody>
+          <tr><td>Back end</td><td>.NET 8 / 9, ASP.NET Core, C#, Web APIs</td></tr>
+          <tr><td>Data</td><td>SQL Server, MySQL, stored procedures</td></tr>
+          <tr><td>Reports</td><td>Crystal Reports, RDLC, Quest</td></tr>
+          <tr><td>Front end</td><td>HTML, CSS, React</td></tr>
+          <tr><td>Delivery</td><td>GitHub Actions</td></tr>
+        </tbody>
+      </table>
+      <p class="rows">5 rows returned</p>
+    </div>
+  </div>
+</section>
+
+<section id="certs" class="certs wrap">
+  <h2 class="title">Certifications</h2>
+  <div class="cert-grid">
+    <button type="button" class="cert" data-tilt data-full="images/cert-ibm.webp">
+      <img src="images/cert-ibm.webp" alt="" loading="lazy">
+      <strong>Introduction to Cybersecurity Tools &amp; Cyber Attacks</strong>
+      <span>IBM on Coursera. Security concepts, tools and cyber attack awareness.</span>
+    </button>
+    <button type="button" class="cert" data-tilt data-full="images/cert-ai.webp">
+      <img src="images/cert-ai.webp" alt="" loading="lazy">
+      <strong>One Million AI Prompters</strong>
+      <span>Practical skills in prompt engineering and effective AI use.</span>
+    </button>
+    <button type="button" class="cert" data-tilt data-full="images/cert-pledge.webp">
+      <img src="images/cert-pledge.webp" alt="" loading="lazy">
+      <strong>UAE Pledge and Commitment</strong>
+      <span>Certificate of appreciation for taking part in the national initiative.</span>
+    </button>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 class="huge">Let's work together</h2>
+    <div class="contact-grid">
+      <div>
+        <p>I'm a .NET developer with database experience, looking for long-term opportunities and collaboration.</p>
+        <a class="mail" href="mailto:gokulkrishna7510@gmail.com">gokulkrishna7510@gmail.com</a>
+        <div class="actions">
+          <button type="button" class="btn glass copy" data-magnet>Copy email</button>
+          <a class="btn glass" data-magnet href="https://www.linkedin.com/in/gokul-krishna-419b022b8" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn glass" data-magnet href="https://github.com/gkhub-tech" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="a1b2c3d4-e5f6-7890-abcd-1234567890ef">
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label class="full">Subject<input name="subject"></label>
+        <label class="full">Message<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn solid full" type="submit">Send message</button>
+        <p class="note full" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap"><span>© <span id="yr">2026</span> Gokul Krishna</span><span>Dubai <time id="clock"></time></span><a href="#top">Back to top</a></footer>
+
+<dialog class="viewer"><form method="dialog"><button class="btn glass">Close</button></form><img src="images/cert-ibm.webp" alt="Certificate"></dialog>
+<script src="script.js"></script>
+</body>
+</html>
