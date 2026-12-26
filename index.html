@@ -10,43 +10,46 @@
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="images/FavIcon.png">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>(c=>{c.add('js');try{if(sessionStorage.getItem('pt'))c.add('arriving');else if(!sessionStorage.getItem('seen'))c.add('first')}catch(e){}})(document.documentElement.classList)</script>
 </head>
 <body>
-<div class="intro" aria-hidden="true"><span>Gokul</span><i></i></div>
+<div class="intro" aria-hidden="true"><span>Gokul Krishna</span><i></i></div>
 <div class="progress" aria-hidden="true"></div>
 
 <header class="nav">
-  <a class="logo" href="#top">Gokul<b>.</b></a>
+  <a class="logo" href="index.html">Gokul<b>.</b></a>
   <nav id="menu" aria-label="Main">
-    <a href="#expertise">Expertise</a><a href="#work">Projects</a><a href="#about">About</a><a href="#certs">Certifications</a>
-    <a class="pill" href="#contact">Hire me</a>
+    <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="certifications.html">Certifications</a>
+    <a class="pill" href="contact.html">Hire me</a>
   </nav>
   <button class="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
 </header>
 
-<main id="top">
-<section class="hero">
-  <div class="hero-art"><img src="images/hero.webp" alt="Illustration of a developer at two monitors beside a bright window" fetchpriority="high"></div>
-  <canvas class="motes" aria-hidden="true"></canvas>
-  <div class="hero-copy wrap">
-    <h1 aria-label="Gokul Krishna"><span class="word">Gokul</span> <span class="word">Krishna</span></h1>
-    <div class="hero-row">
-      <p>.NET developer in Dubai. I build reliable web and Windows applications, from the database up to the last report.</p>
-      <div class="actions">
-        <a class="btn solid" data-magnet href="#work">See my projects</a>
-        <a class="btn glass" data-magnet href="#contact">Get in touch</a>
-      </div>
-    </div>
-    <dl class="stats">
-      <div><dt>Projects delivered</dt><dd data-count="15">15+</dd></div>
-      <div><dt>Tools and frameworks</dt><dd data-count="10">10+</dd></div>
-      <div><dt>Years of experience</dt><dd data-count="4">4+</dd></div>
-      <div class="open"><dt>Status</dt><dd>Open to work</dd></div>
-    </dl>
+<main id="top" data-page="index">
+<section class="stage" aria-roledescription="carousel" aria-label="Introduction and projects">
+ <div class="window">
+  <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="pane-text">
+   <div class="brand"><span>Gokul Krishna<small>.NET developer</small></span><a href="contact.html">Contact</a></div>
+   <div class="slides"><div class="slide on">
+ <p class="badge"><i aria-hidden="true"><b></b><b></b></i><span><strong>Open to work</strong><small>Based in Dubai</small></span></p>
+ <h1 class="headline"><span><span style="--l:0">4+ years of</span></span><span><span style="--l:1">dependable</span></span><span><span style="--l:2">.NET work</span></span></h1>
+ <p class="sub">I build web and Windows applications, from the database up to the last report.</p><a class="link" href="about.html">About me</a></div><div class="slide">
+ <p class="badge"><i aria-hidden="true"><b></b><b></b></i><span><strong>Project</strong><small>React, ASP.NET, MySQL</small></span></p>
+ <h2 class="headline"><span><span style="--l:0">Clinic software,</span></span><span><span style="--l:1">front desk</span></span><span><span style="--l:2">to invoice</span></span></h2>
+ <p class="sub">Patient records, appointments, prescriptions, billing and reporting in one system.</p><a class="link" href="clinic.html">View project</a></div><div class="slide">
+ <p class="badge"><i aria-hidden="true"><b></b><b></b></i><span><strong>Project</strong><small>ASP.NET, C#</small></span></p>
+ <h2 class="headline"><span><span style="--l:0">Billing that</span></span><span><span style="--l:1">keeps the</span></span><span><span style="--l:2">books clear</span></span></h2>
+ <p class="sub">Invoicing, payment tracking and financial management for businesses of any size.</p><a class="link" href="billing.html">View project</a></div><div class="slide">
+ <p class="badge"><i aria-hidden="true"><b></b><b></b></i><span><strong>Project</strong><small>ASP.NET, SQL Server</small></span></p>
+ <h2 class="headline"><span><span style="--l:0">Attendance,</span></span><span><span style="--l:1">recorded and</span></span><span><span style="--l:2">reported</span></span></h2>
+ <p class="sub">Student attendance, record monitoring and reports for educational institutions.</p><a class="link" href="attendance.html">View project</a></div></div>
+   <div class="arrows"><span class="count" aria-live="polite">1 of 4</span><button type="button" class="prev" aria-label="Previous slide">&lt;</button><button type="button" class="next-slide" aria-label="Next slide">&gt;</button></div>
   </div>
+  <div class="pane-art"><svg class="contours" viewBox="0 0 600 260" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path pathLength="1" style="--i:0" d="M385 120C385.2 121.4 385.0 122.9 384.6 124.2C384.1 125.6 383.3 127.0 382.3 128.2C381.3 129.5 380.0 130.7 378.6 131.8C377.2 132.9 375.5 134.0 373.7 134.8C371.9 135.7 370.0 136.5 368.0 137.2C366.1 137.8 364.0 138.4 362.0 138.8C360.0 139.3 358.0 139.7 356.1 140.0C354.2 140.3 352.3 140.6 350.4 140.8C348.6 141.1 346.9 141.3 345.2 141.5C343.4 141.8 341.8 142.0 340.1 142.2C338.5 142.5 336.8 142.7 335.2 143.0C333.5 143.3 331.8 143.6 330.0 143.9C328.2 144.2 326.4 144.5 324.5 144.8C322.5 145.0 320.5 145.3 318.4 145.4C316.3 145.6 314.2 145.7 312.0 145.6C309.8 145.6 307.5 145.5 305.3 145.2C303.1 144.9 300.8 144.5 298.7 144.0C296.6 143.4 294.5 142.8 292.7 142.0C290.8 141.2 289.0 140.2 287.5 139.2C285.9 138.2 284.6 137.0 283.5 135.8C282.3 134.6 281.4 133.3 280.8 132.0C280.1 130.7 279.7 129.3 279.4 128.0C279.2 126.6 279.1 125.3 279.3 123.9C279.4 122.6 279.7 121.3 280.1 120.0C280.6 118.7 281.2 117.5 281.8 116.3C282.5 115.1 283.2 113.9 284.1 112.8C284.9 111.6 285.8 110.5 286.8 109.5C287.7 108.4 288.8 107.4 289.9 106.4C291.0 105.4 292.2 104.4 293.4 103.5C294.7 102.6 296.0 101.7 297.4 100.8C298.8 100.0 300.3 99.2 301.9 98.5C303.5 97.7 305.2 97.1 306.9 96.5C308.7 95.9 310.5 95.4 312.4 95.0C314.3 94.6 316.2 94.3 318.2 94.0C320.1 93.8 322.1 93.6 324.1 93.6C326.1 93.5 328.1 93.6 330.0 93.7C331.9 93.8 333.9 93.9 335.8 94.2C337.7 94.4 339.5 94.7 341.4 95.0C343.2 95.4 345.0 95.8 346.8 96.2C348.6 96.6 350.3 97.0 352.1 97.5C353.9 98.0 355.6 98.5 357.4 99.0C359.1 99.6 360.9 100.1 362.7 100.8C364.4 101.4 366.2 102.1 367.9 102.9C369.6 103.7 371.4 104.5 373.0 105.4C374.6 106.3 376.2 107.3 377.6 108.4C379.0 109.5 380.3 110.7 381.4 111.9C382.4 113.1 383.3 114.5 384.0 115.8C384.6 117.2 385.0 118.6 385.1 120.0Z"/><path pathLength="1" style="--i:1" d="M455 125C455.3 128.0 454.9 131.0 454.0 133.9C453.0 136.8 451.4 139.7 449.3 142.4C447.2 145.1 444.4 147.6 441.4 150.0C438.4 152.3 434.8 154.4 431.1 156.3C427.3 158.1 423.2 159.8 419.1 161.2C415.0 162.6 410.7 163.7 406.5 164.7C402.3 165.7 398.1 166.5 394.0 167.2C389.9 167.9 385.9 168.4 382.1 168.9C378.2 169.4 374.6 169.9 370.9 170.3C367.3 170.8 363.8 171.3 360.3 171.8C356.8 172.4 353.4 172.9 349.9 173.5C346.3 174.1 342.8 174.8 339.0 175.4C335.2 176.0 331.4 176.7 327.3 177.2C323.3 177.7 319.0 178.3 314.6 178.5C310.2 178.8 305.6 179.1 301.0 179.0C296.4 178.9 291.6 178.6 286.9 178.1C282.3 177.5 277.5 176.7 273.1 175.5C268.7 174.4 264.3 173.0 260.3 171.3C256.4 169.6 252.6 167.6 249.4 165.4C246.2 163.3 243.3 160.8 240.9 158.3C238.6 155.8 236.7 153.0 235.3 150.3C233.8 147.5 232.9 144.6 232.4 141.8C231.9 139.0 231.8 136.1 232.1 133.3C232.4 130.5 233.1 127.7 233.9 125.0C234.8 122.3 236.1 119.7 237.4 117.1C238.8 114.6 240.5 112.1 242.2 109.7C243.9 107.4 245.9 105.0 247.9 102.8C249.9 100.6 252.1 98.4 254.5 96.3C256.8 94.2 259.2 92.1 261.9 90.2C264.5 88.2 267.3 86.4 270.3 84.6C273.3 82.8 276.5 81.2 279.8 79.6C283.2 78.1 286.7 76.7 290.4 75.5C294.1 74.3 298.0 73.2 301.9 72.3C305.8 71.4 310.0 70.7 314.1 70.2C318.2 69.8 322.4 69.5 326.5 69.3C330.7 69.2 334.9 69.3 339.0 69.5C343.1 69.7 347.2 70.1 351.2 70.6C355.2 71.1 359.1 71.7 363.0 72.4C366.8 73.1 370.6 73.9 374.4 74.8C378.1 75.6 381.8 76.6 385.6 77.6C389.3 78.6 393.0 79.6 396.7 80.8C400.4 81.9 404.1 83.2 407.8 84.5C411.5 85.9 415.3 87.3 418.9 88.9C422.5 90.6 426.2 92.3 429.6 94.2C433.0 96.2 436.3 98.3 439.3 100.6C442.2 102.9 445.0 105.3 447.2 107.9C449.5 110.5 451.4 113.3 452.7 116.2C454.0 119.0 454.9 122.0 455.1 125.0Z"/><path pathLength="1" style="--i:2" d="M525 130C525.4 134.5 524.8 139.2 523.4 143.6C521.9 148.0 519.4 152.4 516.2 156.5C513.0 160.6 508.9 164.5 504.2 168.1C499.6 171.6 494.1 174.8 488.4 177.7C482.8 180.5 476.4 183.0 470.2 185.2C464.0 187.3 457.3 189.0 451.0 190.6C444.6 192.1 438.1 193.2 431.9 194.3C425.7 195.4 419.6 196.1 413.7 197.0C407.9 197.8 402.2 198.4 396.7 199.2C391.2 199.9 385.9 200.6 380.5 201.4C375.2 202.2 370.0 203.1 364.6 204.0C359.1 204.9 353.7 206.0 348.0 206.9C342.3 207.8 336.4 208.8 330.2 209.6C324.0 210.4 317.5 211.2 310.8 211.7C304.1 212.1 297.1 212.5 290.0 212.3C283.0 212.2 275.7 211.8 268.6 210.9C261.5 210.1 254.2 208.8 247.5 207.1C240.7 205.4 234.0 203.2 228.0 200.6C221.9 198.0 216.2 195.0 211.3 191.7C206.4 188.4 202.0 184.7 198.4 180.8C194.8 177.0 191.9 172.8 189.7 168.6C187.6 164.4 186.2 160.0 185.4 155.6C184.6 151.3 184.5 146.9 184.9 142.6C185.3 138.4 186.4 134.1 187.7 130.0C189.1 125.9 191.0 121.9 193.1 118.0C195.2 114.1 197.7 110.4 200.3 106.7C203.0 103.1 205.9 99.6 209.0 96.1C212.1 92.7 215.5 89.4 219.0 86.2C222.6 83.0 226.3 79.9 230.4 76.9C234.4 73.9 238.7 71.1 243.2 68.4C247.8 65.7 252.6 63.1 257.7 60.8C262.8 58.5 268.2 56.3 273.9 54.5C279.5 52.6 285.4 51.0 291.4 49.6C297.4 48.3 303.7 47.2 310.0 46.5C316.2 45.7 322.7 45.3 329.0 45.1C335.3 44.9 341.7 45.0 348.0 45.3C354.3 45.6 360.5 46.3 366.6 47.0C372.7 47.7 378.7 48.7 384.5 49.8C390.4 50.8 396.2 52.1 402.0 53.4C407.7 54.7 413.3 56.1 419.0 57.6C424.7 59.2 430.3 60.8 436.0 62.5C441.7 64.3 447.3 66.2 453.0 68.2C458.6 70.3 464.4 72.5 469.9 75.0C475.4 77.5 481.0 80.1 486.2 83.1C491.3 86.0 496.4 89.3 500.9 92.7C505.4 96.2 509.7 100.0 513.1 104.0C516.5 107.9 519.5 112.2 521.5 116.6C523.5 120.9 524.8 125.5 525.1 130.0Z"/><path pathLength="1" style="--i:3" d="M595 135C595.5 141.1 594.8 147.3 592.8 153.3C590.8 159.2 587.4 165.2 583.2 170.6C578.9 176.1 573.3 181.4 567.0 186.2C560.8 190.9 553.4 195.3 545.8 199.1C538.2 202.9 529.7 206.3 521.3 209.2C512.9 212.0 504.0 214.4 495.4 216.4C486.8 218.5 478.1 220.0 469.8 221.4C461.4 222.9 453.2 223.9 445.4 225.0C437.5 226.1 429.9 227.0 422.5 228.0C415.0 229.0 408.0 230.0 400.7 231.0C393.5 232.1 386.6 233.3 379.3 234.5C372.0 235.8 364.7 237.1 357.0 238.4C349.3 239.6 341.4 241.0 333.0 242.1C324.7 243.1 316.0 244.2 307.0 244.8C298.0 245.4 288.5 245.9 279.1 245.7C269.6 245.5 259.7 245.0 250.2 243.8C240.7 242.6 230.9 240.9 221.8 238.6C212.7 236.3 203.7 233.4 195.6 229.9C187.5 226.5 179.8 222.4 173.2 218.0C166.6 213.5 160.7 208.5 155.9 203.3C151.0 198.1 147.1 192.5 144.2 186.8C141.3 181.2 139.4 175.3 138.4 169.5C137.3 163.6 137.2 157.7 137.8 152.0C138.3 146.2 139.7 140.5 141.5 135.0C143.4 129.5 145.9 124.1 148.7 118.9C151.6 113.7 154.9 108.6 158.5 103.7C162.0 98.8 166.0 94.1 170.2 89.5C174.3 84.9 178.8 80.4 183.6 76.1C188.4 71.8 193.4 67.6 198.9 63.6C204.3 59.6 210.0 55.8 216.2 52.1C222.3 48.5 228.8 45.1 235.6 42.0C242.5 38.8 249.8 35.9 257.3 33.4C264.9 30.9 272.8 28.7 280.9 26.9C289.0 25.1 297.4 23.7 305.9 22.7C314.3 21.7 322.9 21.1 331.4 20.8C340.0 20.6 348.6 20.7 357.0 21.2C365.4 21.6 373.8 22.4 382.0 23.4C390.2 24.4 398.2 25.7 406.1 27.1C414.1 28.6 421.8 30.2 429.5 32.0C437.3 33.7 444.9 35.7 452.5 37.7C460.1 39.8 467.7 41.9 475.3 44.3C482.9 46.7 490.6 49.2 498.2 52.0C505.8 54.8 513.4 57.7 520.9 61.0C528.3 64.4 535.8 67.9 542.7 71.9C549.7 75.9 556.6 80.2 562.6 84.9C568.6 89.6 574.4 94.7 579.0 100.0C583.6 105.4 587.5 111.1 590.2 116.9C592.9 122.8 594.7 128.9 595.1 135.0Z"/><path pathLength="1" style="--i:4" d="M665 140C665.6 147.6 664.7 155.5 662.2 162.9C659.7 170.4 655.5 177.9 650.1 184.8C644.7 191.7 637.7 198.3 629.8 204.3C622.0 210.2 612.7 215.7 603.2 220.5C593.6 225.4 582.9 229.5 572.4 233.2C561.8 236.8 550.7 239.7 539.9 242.3C529.1 244.9 518.1 246.8 507.7 248.6C497.2 250.4 486.9 251.7 477.0 253.1C467.1 254.5 457.6 255.6 448.3 256.8C438.9 258.1 430.0 259.3 421.0 260.7C411.9 262.0 403.1 263.5 394.0 265.0C384.8 266.6 375.7 268.3 366.0 269.9C356.3 271.4 346.4 273.1 335.9 274.5C325.4 275.9 314.5 277.2 303.2 278.0C291.9 278.7 280.0 279.3 268.1 279.0C256.2 278.8 243.8 278.2 231.8 276.7C219.8 275.2 207.6 273.1 196.2 270.2C184.8 267.3 173.5 263.6 163.3 259.2C153.1 254.9 143.5 249.8 135.1 244.2C126.8 238.6 119.4 232.3 113.3 225.8C107.3 219.3 102.4 212.2 98.7 205.1C95.1 198.0 92.7 190.6 91.3 183.3C90.0 176.0 89.9 168.5 90.6 161.3C91.3 154.1 93.1 146.9 95.3 140.0C97.6 133.1 100.8 126.3 104.4 119.7C107.9 113.2 112.1 106.8 116.6 100.7C121.1 94.5 126.0 88.6 131.3 82.8C136.6 77.0 142.2 71.4 148.2 66.0C154.2 60.6 160.5 55.4 167.4 50.3C174.2 45.3 181.4 40.5 189.1 35.9C196.8 31.4 204.9 27.0 213.5 23.1C222.2 19.2 231.3 15.6 240.8 12.4C250.3 9.3 260.3 6.5 270.4 4.3C280.6 2.0 291.2 0.2 301.7 -1.1C312.3 -2.3 323.2 -3.1 333.9 -3.4C344.6 -3.7 355.4 -3.5 366.0 -3.0C376.6 -2.5 387.1 -1.4 397.4 -0.2C407.7 1.1 417.8 2.7 427.7 4.5C437.7 6.3 447.4 8.4 457.1 10.6C466.8 12.8 476.4 15.2 485.9 17.8C495.5 20.4 505.0 23.1 514.6 26.1C524.2 29.1 533.8 32.2 543.3 35.7C552.9 39.2 562.5 42.9 571.9 47.1C581.2 51.3 590.6 55.8 599.3 60.8C608.1 65.8 616.7 71.2 624.3 77.1C631.9 83.0 639.0 89.3 644.8 96.1C650.6 102.8 655.6 110.0 659.0 117.3C662.4 124.6 664.6 132.4 665.1 140.0Z"/><path pathLength="1" style="--i:5" d="M735 145C735.7 154.2 734.6 163.6 731.6 172.6C728.6 181.6 723.5 190.6 717.0 198.9C710.6 207.2 702.1 215.2 692.6 222.4C683.2 229.6 672.1 236.2 660.5 242.0C649.0 247.8 636.2 252.8 623.5 257.2C610.8 261.5 597.3 265.0 584.3 268.1C571.4 271.2 558.2 273.6 545.5 275.7C532.9 277.9 520.5 279.5 508.6 281.1C496.7 282.8 485.3 284.1 474.0 285.6C462.8 287.2 452.1 288.6 441.2 290.3C430.3 291.9 419.7 293.7 408.7 295.5C397.7 297.4 386.7 299.4 375.0 301.3C363.3 303.2 351.4 305.3 338.8 306.9C326.1 308.6 312.9 310.2 299.3 311.1C285.7 312.0 271.4 312.7 257.1 312.4C242.8 312.2 227.9 311.4 213.5 309.6C199.0 307.8 184.3 305.2 170.6 301.7C156.8 298.2 143.2 293.8 130.9 288.6C118.7 283.4 107.1 277.2 97.0 270.5C87.0 263.7 78.1 256.2 70.8 248.3C63.5 240.5 57.6 231.9 53.2 223.4C48.8 214.9 46.0 205.9 44.3 197.1C42.7 188.3 42.6 179.4 43.4 170.7C44.2 162.0 46.4 153.3 49.1 145.0C51.9 136.7 55.8 128.5 60.0 120.6C64.3 112.7 69.3 105.1 74.7 97.7C80.1 90.3 86.1 83.1 92.4 76.1C98.8 69.2 105.5 62.5 112.8 55.9C120.0 49.4 127.6 43.1 135.8 37.0C144.0 31.0 152.7 25.2 162.0 19.7C171.2 14.2 181.1 9.0 191.5 4.3C201.8 -0.4 212.8 -4.8 224.2 -8.6C235.7 -12.4 247.7 -15.7 259.9 -18.4C272.1 -21.1 284.9 -23.3 297.6 -24.8C310.4 -26.4 323.5 -27.3 336.4 -27.7C349.2 -28.1 362.3 -27.8 375.0 -27.2C387.7 -26.5 400.4 -25.3 412.8 -23.8C425.2 -22.3 437.3 -20.3 449.3 -18.1C461.3 -16.0 473.0 -13.5 484.7 -10.8C496.4 -8.1 507.9 -5.2 519.4 -2.1C530.9 1.0 542.4 4.3 553.9 7.8C565.4 11.4 577.0 15.2 588.5 19.4C600.0 23.6 611.6 28.1 622.8 33.1C634.1 38.2 645.4 43.6 655.9 49.6C666.4 55.6 676.8 62.2 685.9 69.2C695.1 76.3 703.7 84.0 710.7 92.1C717.7 100.2 723.7 108.9 727.7 117.7C731.8 126.5 734.5 135.8 735.1 145.0Z"/><path pathLength="1" style="--i:6" d="M805 150C805.9 160.7 804.5 171.8 801.0 182.3C797.4 192.8 791.6 203.3 784.0 213.0C776.4 222.7 766.5 232.1 755.5 240.5C744.4 248.9 731.4 256.6 717.9 263.4C704.4 270.2 689.4 276.1 674.6 281.2C659.7 286.3 644.0 290.4 628.8 294.0C613.6 297.6 598.2 300.4 583.4 302.9C568.7 305.4 554.2 307.3 540.3 309.2C526.3 311.1 513.0 312.7 499.8 314.5C486.7 316.2 474.1 317.9 461.4 319.9C448.6 321.8 436.3 323.9 423.4 326.0C410.5 328.2 397.6 330.6 384.0 332.8C370.4 335.0 356.4 337.5 341.6 339.4C326.9 341.3 311.4 343.2 295.5 344.2C279.6 345.3 262.9 346.1 246.2 345.8C229.4 345.5 212.0 344.5 195.1 342.5C178.2 340.4 161.0 337.4 144.9 333.3C128.8 329.2 112.9 324.0 98.6 317.9C84.3 311.8 70.7 304.6 59.0 296.7C47.2 288.9 36.8 280.0 28.3 270.8C19.7 261.6 12.8 251.7 7.7 241.7C2.5 231.7 -0.8 221.2 -2.7 210.9C-4.6 200.7 -4.7 190.2 -3.7 180.0C-2.8 169.9 -0.3 159.8 3.0 150.0C6.2 140.2 10.7 130.7 15.7 121.5C20.6 112.3 26.5 103.3 32.9 94.7C39.2 86.0 46.1 77.6 53.6 69.5C61.0 61.4 68.9 53.5 77.3 45.9C85.8 38.2 94.7 30.8 104.3 23.8C113.9 16.7 124.1 9.9 134.9 3.5C145.7 -2.9 157.2 -9.0 169.4 -14.5C181.5 -20.1 194.4 -25.2 207.7 -29.6C221.0 -34.0 235.1 -38.0 249.4 -41.1C263.7 -44.3 278.6 -46.8 293.5 -48.6C308.4 -50.4 323.7 -51.5 338.8 -51.9C353.9 -52.4 369.1 -52.1 384.0 -51.3C398.9 -50.6 413.7 -49.1 428.2 -47.4C442.7 -45.6 456.9 -43.3 470.9 -40.8C484.9 -38.2 498.6 -35.3 512.3 -32.2C526.0 -29.1 539.4 -25.7 552.9 -22.1C566.4 -18.4 579.8 -14.6 593.2 -10.4C606.7 -6.2 620.2 -1.8 633.7 3.1C647.1 8.1 660.7 13.3 673.8 19.2C687.0 25.1 700.2 31.4 712.5 38.4C724.8 45.5 736.9 53.1 747.6 61.4C758.3 69.7 768.4 78.7 776.6 88.1C784.7 97.6 791.7 107.7 796.5 118.1C801.3 128.4 804.4 139.3 805.1 150.0Z"/></svg><div class="plates"><figure class="plate on ink-own"><img class="ink" src="images/desk-ink.webp" alt="Ink drawing of a developer working at two monitors"><img class="colour" src="images/desk.webp" alt=""></figure><figure class="plate photo p-clinic"><img class="ink" src="images/clinic.webp" alt="Medics with a screen, checklist and medicines"><img class="colour" src="images/clinic.webp" alt=""></figure><figure class="plate photo p-billing"><img class="ink" src="images/billing.webp" alt="A person selecting an invoice on a floating screen"><img class="colour" src="images/billing.webp" alt=""></figure><figure class="plate photo p-attendance"><img class="ink" src="images/attendance.webp" alt="People registering on large screens"><img class="colour" src="images/attendance.webp" alt=""></figure></div></div>
+  <button type="button" class="wand" aria-pressed="false" aria-label="Show the artwork in colour" data-magnet><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 15 9m-2-2 4 4M7 4v4M5 6h4M18 3v4m-2-2h4M19 14v4m-2-2h4"/></svg></button>
+ </div>
 </section>
-
 <div class="marquee" aria-hidden="true"><div class="track">
   <span>.NET 9</span><span>ASP.NET Core</span><span>C#</span><span>SQL Server</span><span>MySQL</span><span>React</span><span>Web APIs</span><span>Stored procedures</span><span>Crystal Reports</span><span>RDLC</span><span>GitHub Actions</span>
 </div></div>
@@ -77,110 +80,11 @@
   </div>
 </section>
 
-<section id="work" class="work wrap">
-  <h2 class="title">Selected projects</h2>
-
-  <article class="project">
-    <figure class="shot light" data-tilt><img src="images/clinic.webp" alt="Clinic management illustration: two medics with a screen, checklist and medicines" loading="lazy"></figure>
-    <div class="info">
-      <h3>Clinic Management Software</h3>
-      <p>One platform for patient care, appointment scheduling, billing and administration, from registration and medical records through to invoicing and reporting.</p>
-      <ul class="feats"><li>Electronic medical records</li><li>Appointments and automated reminders</li><li>Digital prescriptions</li><li>Staff management and analytics</li></ul>
-      <ul class="tags"><li>React</li><li>ASP.NET</li><li>MySQL</li></ul>
-    </div>
-  </article>
-
-  <article class="project flip">
-    <figure class="shot" data-tilt><img src="images/billing.webp" alt="Person selecting an invoice icon on a floating screen" loading="lazy"></figure>
-    <div class="info">
-      <h3>Billing Software</h3>
-      <p>Automates invoicing, payment tracking and financial management for small businesses, service providers, retail stores and enterprises.</p>
-      <ul class="feats"><li>Accurate invoice creation</li><li>Payment and transaction tracking</li><li>Full view of your finances</li></ul>
-      <ul class="tags"><li>ASP.NET</li><li>C#</li></ul>
-    </div>
-  </article>
-
-  <article class="project">
-    <figure class="shot" data-tilt><img src="images/attendance.webp" alt="Attendance and registration illustration" loading="lazy"></figure>
-    <div class="info">
-      <h3>Attendance Management System</h3>
-      <p>A simple, reliable way for educational institutions to manage student attendance, monitor records and generate reports.</p>
-      <ul class="feats"><li>Student attendance</li><li>Record monitoring</li><li>Report generation</li></ul>
-      <ul class="tags"><li>ASP.NET</li><li>SQL Server</li></ul>
-    </div>
-  </article>
-</section>
-
-<section id="about" class="about">
-  <div class="wrap about-grid">
-    <div class="about-copy">
-      <h2 class="title">Good design, dependable code</h2>
-      <p>I'm Gokul, a .NET developer with 4+ years of hands-on experience building robust, scalable web and Windows applications. Based in Dubai, I bring a full-stack view: clean front ends on solid back-end architecture and APIs.</p>
-      <p>I work with .NET, Microsoft SQL Server, MySQL, stored procedures, Crystal Reports and RDLC to deliver complete solutions that are fast, secure and built to last.</p>
-    </div>
-    <div class="console">
-      <div class="console-bar"><span>gokul.sql</span><button type="button" class="run">Run query</button></div>
-      <pre><code class="sql" aria-label="SELECT area, tools FROM Gokul.Skills;"></code></pre>
-      <table>
-        <thead><tr><th>area</th><th>tools</th></tr></thead>
-        <tbody>
-          <tr><td>Back end</td><td>.NET 8 / 9, ASP.NET Core, C#, Web APIs</td></tr>
-          <tr><td>Data</td><td>SQL Server, MySQL, stored procedures</td></tr>
-          <tr><td>Reports</td><td>Crystal Reports, RDLC, Quest</td></tr>
-          <tr><td>Front end</td><td>HTML, CSS, React</td></tr>
-          <tr><td>Delivery</td><td>GitHub Actions</td></tr>
-        </tbody>
-      </table>
-      <p class="rows">5 rows returned</p>
-    </div>
-  </div>
-</section>
-
-<section id="certs" class="certs wrap">
-  <h2 class="title">Certifications</h2>
-  <div class="cert-grid">
-    <button type="button" class="cert" data-tilt data-full="images/cert-ibm.webp">
-      <img src="images/cert-ibm.webp" alt="" loading="lazy">
-      <strong>Introduction to Cybersecurity Tools &amp; Cyber Attacks</strong>
-      <span>IBM on Coursera. Security concepts, tools and cyber attack awareness.</span>
-    </button>
-    <button type="button" class="cert" data-tilt data-full="images/cert-ai.webp">
-      <img src="images/cert-ai.webp" alt="" loading="lazy">
-      <strong>One Million AI Prompters</strong>
-      <span>Practical skills in prompt engineering and effective AI use.</span>
-    </button>
-    <button type="button" class="cert" data-tilt data-full="images/cert-pledge.webp">
-      <img src="images/cert-pledge.webp" alt="" loading="lazy">
-      <strong>UAE Pledge and Commitment</strong>
-      <span>Certificate of appreciation for taking part in the national initiative.</span>
-    </button>
-  </div>
-</section>
-
-<section id="contact" class="contact">
-  <div class="wrap">
-    <h2 class="huge">Let's work together</h2>
-    <div class="contact-grid">
-      <div>
-        <p>I'm a .NET developer with database experience, looking for long-term opportunities and collaboration.</p>
-        <a class="mail" href="mailto:gokulkrishna7510@gmail.com">gokulkrishna7510@gmail.com</a>
-        <div class="actions">
-          <button type="button" class="btn glass copy" data-magnet>Copy email</button>
-          <a class="btn glass" data-magnet href="https://www.linkedin.com/in/gokul-krishna-419b022b8" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn glass" data-magnet href="https://github.com/gkhub-tech" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
-      <form action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="a1b2c3d4-e5f6-7890-abcd-1234567890ef">
-        <label>Name<input name="name" required autocomplete="name"></label>
-        <label>Email<input name="email" type="email" required autocomplete="email"></label>
-        <label class="full">Subject<input name="subject"></label>
-        <label class="full">Message<textarea name="message" rows="4" required></textarea></label>
-        <button class="btn solid full" type="submit">Send message</button>
-        <p class="note full" role="status"></p>
-      </form>
-    </div>
-  </div>
+<section class="teaser wrap"><h2 class="title">Selected projects</h2><ul class="index"><li><a href="clinic.html" data-peek="images/clinic.webp"><span>Clinic Management Software</span></a></li><li><a href="billing.html" data-peek="images/billing.webp"><span>Billing Software</span></a></li><li><a href="attendance.html" data-peek="images/attendance.webp"><span>Attendance Management System</span></a></li></ul><a class="btn glass" data-magnet href="projects.html">All projects</a></section><section class="collab">
+ <div class="orbs" aria-hidden="true"><i class="glow"></i><i class="o y"></i><i class="o g"></i><i class="o g2"></i><i class="o b"></i><i class="o y2"></i></div>
+ <p>Need something built to last?</p>
+ <h2>Let’s collaborate</h2>
+ <a class="btn solid" data-magnet href="contact.html">Get in touch</a>
 </section>
 </main>
 
